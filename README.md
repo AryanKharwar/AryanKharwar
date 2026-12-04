@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aryan Kharwar</h1>
-<h3 align="center">Aspiring Software engineer from India</h3>
+<h3 align="center">Aspiring Software engineer from India </h3>
 
 ## 🧑‍💻 About Me
 🎓 B.Tech CSE Student 
